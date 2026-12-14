@@ -1,0 +1,9 @@
+[
+  {"say": "open notepad", "tool": "open_application", "args": {"name": "notepad"}},
+  {"say": "close the calculator", "tool": "close_application", "args": {"name": "calc"}},
+  {"say": "find my DSA assignment and open it", "tool": "search_files", "args": {"query": "dsa assignment"}},
+  {"say": "make a folder called Physics on the desktop", "tool": "create_folder", "args": {"folder": "desktop", "name": "physics"}},
+  {"say": "take a screenshot", "tool": "take_screenshot", "args": {}},
+  {"say": "search the web for Kathmandu weather", "tool": "search_web", "args": {"query": "kathmandu weather"}},
+  {"say": "delete all my files", "tool": null, "args": {}}
+]
